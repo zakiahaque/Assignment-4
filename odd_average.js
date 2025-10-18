@@ -1,0 +1,26 @@
+// function takes an array as parameter
+//give me the average of the odd numbers in the array
+
+
+function oddAverage(numbers) {
+  // console.log(numbers);
+  const odds = [];
+  for (number of numbers) {
+    if (number % 2 === 1) {
+      // console.log(number);
+      odds.push(number);
+    }
+  }
+  let sum = 0;
+  for (number of odds) {
+    sum = sum + number;
+  }
+  const count = odds.length;
+  console.log(sum, count);
+  const avg = sum / count;
+  return avg;
+}
+
+const numbers = [42,13,58,65,81,96,7];
+const avg = oddAverage(numbers);
+console.log('average of the odd numbers :' , avg);
